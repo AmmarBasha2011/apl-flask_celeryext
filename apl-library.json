@@ -1,0 +1,20 @@
+{
+  "name": "flask_celeryext",
+  "package": "flask-celeryext",
+  "version": "1.0.0",
+  "title": "مكتبة flask_celeryext للغة APL",
+  "description": "مكتبة flask_celeryext للغة APL. كلمات عربية للغة APL تلف حزمة flask_celeryext.",
+  "entry": "flask_celeryext_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flask-celeryext"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flask_celeryext"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flask_celeryext"
+}

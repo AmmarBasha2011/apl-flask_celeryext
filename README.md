@@ -1,3 +1,5 @@
+Last updated: 2026-12-14
+
 # مكتبة flask_celeryext للغة APL
 
 مكتبة flask_celeryext للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flask_celeryext`.
